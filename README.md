@@ -1,6 +1,6 @@
-# Code Workspace
+# RHP
 
-Workspace for Java, C++, and Python code in VS Code (`E:\Code`).
+Coding workspace for Java, C++, and Python in VS Code (`E:\Code`), synced to GitHub (`sanjeevms2007-ship-it/RHP`).
 
 ## Folder Structure
 - `Java/` — Java programs
