@@ -1,0 +1,38 @@
+# C / C++ compiled binaries and build artifacts
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.pdb
+*.ilk
+*.d
+
+# Java compiled files
+*.class
+*.jar
+*.war
+*.ear
+*.ctxt
+hs_err_pid*
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# OS and temporary files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log
