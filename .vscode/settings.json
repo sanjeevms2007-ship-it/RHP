@@ -3,6 +3,8 @@
     "editor.formatOnPaste": false,
     "editor.pasteAs.enabled": false,
     "editor.inlineSuggest.enabled": false,
+    "editor.inlayHints.enabled": "off",
+    "java.inlayHints.parameterNames.enabled": "none",
     "editor.quickSuggestions": {
         "other": "on",
         "comments": "off",
